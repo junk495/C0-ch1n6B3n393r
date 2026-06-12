@@ -41,3 +41,4 @@ Statische Homepage für Judith Beneder, MSc — Supervision, Coaching & Organisa
 - Branch: main
 - Deployment: GitHub Pages
 - Keine LICENSE-Datei (Alle Rechte vorbehalten)
+- NIEMALS automatisch nach GitHub pushen! `git push` nur manuell durch den Benutzer.

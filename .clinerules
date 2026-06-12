@@ -41,4 +41,6 @@ Statische Homepage für Judith Beneder, MSc — Supervision, Coaching & Organisa
 - Branch: main
 - Deployment: GitHub Pages
 - Keine LICENSE-Datei (Alle Rechte vorbehalten)
-- NIEMALS automatisch nach GitHub pushen! `git push` nur manuell durch den Benutzer.
+- NIEMALS Git-Befehle ausführen! Kein git init, git add, git commit oder git push.
+- Cline zeigt nur an, welche Dateien geändert wurden.
+- Alle Git-Operationen (Stage, Commit, Push) macht der Benutzer manuell in VSCode.

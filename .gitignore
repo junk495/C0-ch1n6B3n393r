@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.vs/
+.vscode/
+_Gemini*
+desktop.ini
+Thumbs.db

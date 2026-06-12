@@ -1,0 +1,43 @@
+# ClineRules — coaching beneder
+
+## Projekt
+Statische Homepage für Judith Beneder, MSc — Supervision, Coaching & Organisationsentwicklung
+
+## Technologie-Stack
+- Verwende ausschließlich HTML5, CSS3 und Vanilla JavaScript.
+- Keine Build-Tools (Webpack, Vite), kein Node.js-Backend.
+- Keine Frameworks wie React, Vue, Angular oder Svelte vorschlagen.
+- Tailwind CSS (lokal eingebunden) ist als Utility-Framework erlaubt.
+- Chart.js ist nur auf Seiten mit Diagrammen einzubinden — nicht global.
+- Lucide Icons (lokal über lucide.min.js) verwenden, keine externen Icon-CDN-Aufrufe.
+
+## Design-Richtlinien
+- Emerald-Farbpalette als Brand-Farbe (#059669, #047857, #34d399, #ecfdf5).
+- Slate-Farben (#0f172a bis #f8fafc) für Hintergründe, Text und neutrale Elemente.
+- Schriftfamilie: Inter (lokal als Inter-Variable.woff2 in fonts/ eingebunden).
+- Modernes CSS für Layouts: Flexbox, Grid.
+- Responsive Design: Mobile (<640px), Tablet (640-1024px), Desktop (>1024px).
+- Fixierter Header mit Logo + Navigation + Scroll-Spy.
+- Abgerundete Karten (rounded-2xl/rounded-3xl) mit dezenten Shadows.
+
+## DSGVO & Rechtliches (Österreich)
+- Keine externen Ressourcen! Alle Fonts, Scripts und Stylesheets lokal hosten.
+- Kein Google Fonts-Aufruf, kein CDN für Tailwind/Chart.js/Lucide.
+- robots.txt mit Disallow für gesamte Seite während der Testphase.
+- <meta name="robots" content="noindex, nofollow"> in allen HTML-Dateien.
+- Keine Cookies, kein Tracking, kein Analytics.
+- Impressum und Datenschutzerklärung als separate HTML-Dateien, von jeder Seite aus verlinkt.
+- AV-Vertrag mit Hoster (World4You) muss für Produktivbetrieb bestätigt werden.
+- Vor Live-Gang: Vollständige Adressdaten im Impressum + Datenschutz eintragen.
+
+## Code-Qualität
+- Keine toten oder ungenutzten Script-Blöcke im Code lassen.
+- JavaScript nur dort einsetzen, wo es echte Interaktivität bringt (Navigation, Accordions, Charts).
+- HTML semantisch korrekt strukturieren (section, nav, main, article, header, footer).
+- Vor dem Pushen immer .gitignore prüfen — keine Binärdateien oder temporären Dateien committen.
+
+## Git & Deployment
+- Repository: GitHub (junk495/C0-ch1n6B3n393r)
+- Branch: main
+- Deployment: GitHub Pages
+- Keine LICENSE-Datei (Alle Rechte vorbehalten)

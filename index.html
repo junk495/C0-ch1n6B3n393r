@@ -657,9 +657,6 @@
     </footer>
 
     <script>
-        // Initialize Lucide Icons
-        lucide.createIcons();
-
         // Interactive mobile menu toggler
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
@@ -820,6 +817,11 @@
                 }
             });
         });
+
+        // Initialize Lucide Icons - must run last to not block other scripts
+        if (typeof lucide !== 'undefined') {
+            lucide.createIcons();
+        }
     </script>
 
 </body></html>
